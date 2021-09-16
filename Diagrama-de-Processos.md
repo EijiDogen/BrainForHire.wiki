@@ -1,0 +1,2 @@
+![Afiliação de Professor](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/afiliacao_de_professor.png)
+![Solicitação de serviço pelo cliente e pagamento](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/cliente_solicitacao_de_servico_e_pagamento.png)
