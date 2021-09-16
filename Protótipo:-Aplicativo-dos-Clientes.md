@@ -1,7 +1,6 @@
-Nessa página organizaremos os protótipos de software que foram criados para representar as muitas funcionalidades da BrainForHire.
-
-## Aplicativo dos Clientes
+Nesta página esta o protótipo do aplicativo designado para os clientes (alunos) a utilizarem. Foi desenvolvido com praticidade em mente.
 Responsável: Renato Daros
+
 ### Buscando professor
 ![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/ClienteBuscandoProfessor.png)
 
