@@ -5,4 +5,4 @@
 
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
 [desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
-[eqipe]: https://github.com/EijiDogen/BrainForHire/wiki/Equipe
+[equipe]: https://github.com/EijiDogen/BrainForHire/wiki/Equipe
