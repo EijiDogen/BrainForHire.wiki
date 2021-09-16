@@ -1,8 +1,8 @@
 # BrainForHire
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Descrição][desc]
+* [Nossa equipe][equipe]
 
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
+[eqipe]: https://github.com/EijiDogen/BrainForHire/wiki/Equipe
