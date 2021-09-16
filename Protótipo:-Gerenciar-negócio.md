@@ -11,3 +11,6 @@ Responsável: Eiji Dogen
 ![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/admpendentestestes.png)
 ![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/admpendentestestesprogresso.png)
 
+### Aplicando exames em professores
+![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/admbancodados.png)
+![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/admpagamentospendentes.png)
