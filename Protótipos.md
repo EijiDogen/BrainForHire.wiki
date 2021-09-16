@@ -1,28 +1,28 @@
 Nessa página organizaremos os protótipos de software que foram criados para representar as muitas funcionalidades da BrainForHire.
 
 ## Aplicativo dos Clientes
-# Buscando professor
+### Buscando professor
 ![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/ClienteBuscandoProfessor.png)
 
-# Criando um acordo (Proposta)
+### Criando um acordo (Proposta)
 ![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/ClienteProposta.png)
 
-# Funcionalidades
+### Funcionalidades
 ![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/ClienteFuncionalidades.png)
 
 ## Aplicativo dos Professores
-# Cadastro
+### Cadastro
 
 
-# Funcionalidades
+### Funcionalidades
 
 
-# Comunicação com clientes
+### Comunicação com clientes
 
 
 ## Gerenciar negócio
-# Menu
+### Menu
 
-# Afiliação de professores
+### Afiliação de professores
 
-# Aplicando exames em professores
+### Aplicando exames em professores
