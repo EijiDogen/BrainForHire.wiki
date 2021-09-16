@@ -1,6 +1,6 @@
 # BrainForHire
 * [Home][home]
-* [Descrição][desc]
+* [Nosso objetivo][desc]
 * [Nossa equipe][equipe]
 
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
