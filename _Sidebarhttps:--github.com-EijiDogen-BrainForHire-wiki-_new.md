@@ -15,6 +15,6 @@
 [desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
 [equipe]: https://github.com/EijiDogen/BrainForHire/wiki/Equipe
 [diagrama]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Processos
-[protclientes]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipos#aplicativo-dos-clientes
-[protprof]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipos#aplicativo-dos-professores
-[protgerencia]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipos#gerenciar-neg%C3%B3cio
+[protclientes]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipo:-Aplicativo-dos-Clientes
+[protprof]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipo:-Aplicativo-dos-Professores
+[protgerencia]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipo:-Gerenciar-neg%C3%B3cio
