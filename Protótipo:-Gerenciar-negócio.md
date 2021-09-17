@@ -1,4 +1,5 @@
 Esta é a página dedicada a interface que permite gestores do negócio consultar e controlar as atividades que estão ocorrendo.
+
 Responsável: Eiji Dogen
 ### Menu
 ![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/admmenu.png)
