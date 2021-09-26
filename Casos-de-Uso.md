@@ -10,7 +10,7 @@
 
 **Gerente**: Gerenciam o funcionamento da empresa. São responsáveis por validar o conhecimento dos professores e gerenciam os dados no sistema para garantir o correto funcionamento do serviço.
 
-# Casos de uso:
+## Casos de uso:
 **Validação de professor (Professores e Gerente)**: Processo de cadastro de um professor no sistema. Os professores se cadastram no sistema e precisam realizar exames para mostrar que possuem um conhecimento mínimo em sua área escolhida. Os gerentes são responsáveis por supervisionar esse processo.
 
 **Atualizar o certificado e conhecimentos (Professores)**: Atualizam seu perfil com novos conhecimentos. Quando alunos buscam um professor, os conhecimentos são importantes para o sistema direcionar os professores para a busca.
