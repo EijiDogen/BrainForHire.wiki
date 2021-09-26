@@ -1,9 +1,9 @@
-##Diagrama
+## Diagrama
 ![Casos de Uso](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/CasosDeUso.png)
 
-##Descrição:
+## Descrição:
 
-#Atores:
+# Atores:
 **Professor**: São os provedores de serviço. Eles recebem solicitações de alunos para leciona-los em aulas particulares.
 
 **Alunos**: Solicitam aulas particulares de professores através do aplicativo.
