@@ -11,6 +11,12 @@
 * [Aplicativo dos professores][protprof]
 * [Gerenciar negócio][protgerencia]
 
+# Casos de uso
+* [Casos de uso][protclientes]
+* [Especificação][protclientes]
+* [Especificação][protclientes]
+* [Casos de uso][protclientes]
+
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
 [desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
 [equipe]: https://github.com/EijiDogen/BrainForHire/wiki/Equipe
