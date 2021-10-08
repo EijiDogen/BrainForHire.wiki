@@ -9,7 +9,8 @@ Identificador: UC02
 Principal: Gerente
 Secundário: Professor
 
-Sumário: Gerente recebe os pedidos de cadastro e atualização de conhecimento e deve avaliar a autenticidade dos documentos e aplicar as avaliações digitais para determinar se o professor poderá se cadastrar no sistema. 
+### Sumário
+Gerente recebe os pedidos de cadastro e atualização de conhecimento e deve avaliar a autenticidade dos documentos e aplicar as avaliações digitais para determinar se o professor poderá se cadastrar no sistema. 
 
 Complexidade: Média 
 
@@ -19,12 +20,12 @@ Pontos de Inclusão: Não há
 Pontos de Extensão: Não há 
 
   
-# Pré-Condições
+## Pré-Condições
 1. Gerente deve estar autenticado 
 2. Deve haver ao menos um pedido de cadastro ou atualização no sistema 
 
 
-# Fluxo Principal 
+## Fluxo Principal 
 
 1. Gerente escolhe avaliar o cadastro de professores.
 2. Sistema retorna uma lista de professores que enviaram pedido de cadastro. 
@@ -37,7 +38,7 @@ Pontos de Extensão: Não há
 9. Sistema notifica o professor e disponibiliza as provas a ele. 
 10. Gerente encerra o processo de avaliação, encerrando o caso de uso. 
 
-# Fluxo alternativo 
+## Fluxo alternativo 
 **6a. Gerente recusa o cadastro do professor. **
    6a1. Gerente recusa o cadastro devido a alguma inconsistência na documentação. 
    6a2. Sistema notifica o professor sobre a rejeição. 
