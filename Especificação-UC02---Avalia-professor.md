@@ -1,4 +1,4 @@
-Responsável: Eiji Dogen
+Responsável: Eiji Dogen<br>
 RA: 22.219.027-4
 
 # Caso de uso: Avalia professor 
@@ -40,16 +40,13 @@ Pontos de Extensão: Não há
 10. Gerente encerra o processo de avaliação, encerrando o caso de uso. 
 
 ## Fluxo alternativo 
-6a. Gerente recusa o cadastro do professor.
+**6a. Gerente recusa o cadastro do professor.<br>**
+6a1. Gerente recusa o cadastro devido a alguma inconsistência na documentação.<br>
+6a2. Sistema notifica o professor sobre a rejeição.<br>
+6a3. Sistema retorna o gerente à lista de professores<br>
+6a4. Retorna ao passo 3 do fluxo principal<br>
 
-	6a1. Gerente recusa o cadastro devido a alguma inconsistência na documentação.
-	6a2. Sistema notifica o professor sobre a rejeição.
-	6a3. Sistema retorna o gerente à lista de professores
-	6a4. Retorna ao passo 3 do fluxo principal
 
-
-10a. Gerente decide avaliar outro professor.
-
-   10a1. Sistema retorna o gerente à lista de professores.
-
-   10a2. Retorna ao passo 3 do fluxo principal.
+**10a. Gerente decide avaliar outro professor.<br>**
+10a1. Sistema retorna o gerente à lista de professores.<br>
+10a2. Retorna ao passo 3 do fluxo principal.<br>
