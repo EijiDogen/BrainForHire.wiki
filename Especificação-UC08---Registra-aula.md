@@ -1,13 +1,17 @@
-Responsável: Bruno da Silva Soffo
+Responsável: Bruno da Silva Soffo<br>
 RA: 22.219.001-9
+
+# Caso de uso: Registra aula
 
 Identificador: UC08 
 
-Atores Principais: Professor 
+## Atores 
+Principais: Professor 
 
 Secundário: Aluno 
 
-Sumário: Toda vez que um professor realizar uma aula, ele deve registrar seu serviço para que fique guardado no histórico de aulas. 
+### Sumário
+Toda vez que um professor realizar uma aula, ele deve registrar seu serviço para que fique guardado no histórico de aulas. 
 
 Complexidade: Média 
 
@@ -17,19 +21,12 @@ Pontos de Inclusão:	Não há
 
 Pontos de Extensão	Não há 
 
- 
+## Pré-condições
+1. Precisa estar autenticado no aplicativo; 
+2. Uma proposta de aluno precisa estar em andamento; 
 
- 
 
-Pré-condição: 
-
-Precisa estar autenticado no aplicativo; 
-
-Uma proposta de aluno precisa estar em andamento; 
-
- 
-
-Fluxo Principal: 
+## Fluxo Principal: 
 
 1. Professor acessa a página para registrar uma aula que ele lecionou; 
 
@@ -56,9 +53,6 @@ Fluxo Principal:
  
 
 Fluxos alternativos: 
-
-11a. Professor decide registrar outra aula. 
-
-	11a1. Professor clica em “Novo registro” 
-
-	11a2. Retorna ao passo 2 do fluxo principal. 
+**11a. Professor decide registrar outra aula. **
+11a1. Professor clica em “Novo registro” 
+11a2. Retorna ao passo 2 do fluxo principal. 
