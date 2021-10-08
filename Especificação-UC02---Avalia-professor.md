@@ -16,7 +16,7 @@ Complexidade: Média
 
 Pós-Condições:	Professor é cadastrado no sistema; Provas para avaliação são enviadas para o professor;  Professor é notificado. 
 
-Pontos de Inclusão: Não há 
+Pontos de Inclusão: Não há
 Pontos de Extensão: Não há 
 
   
