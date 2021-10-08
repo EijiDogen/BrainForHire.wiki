@@ -18,7 +18,6 @@ Pós-Condições:	Professor é cadastrado no sistema; Provas para avaliação s�
 
 Pontos de Inclusão: Não há
 Pontos de Extensão: Não há 
-
   
 ## Pré-Condições
 1. Gerente deve estar autenticado 
