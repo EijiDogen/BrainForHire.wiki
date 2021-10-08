@@ -44,7 +44,7 @@ Pontos de Extensão	Não há
 
 8. Sistema envia ao professor o valor da aula com as taxas já abatidas. 
 
-9.Professor recebe o valor combinado pela proposta com as taxas já abatidas.
+9. Professor recebe o valor combinado pela proposta com as taxas já abatidas.
 
 10. Professor avalia o comportamento do aluno.
 
