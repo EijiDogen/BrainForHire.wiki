@@ -1,5 +1,7 @@
-Caso de uso: Avalia professor 
+Responsável: Eiji Dogen
+RA: 22.219.027-4
 
+Caso de uso: Avalia professor 
 Sumário 
 
 Avalia professor 
