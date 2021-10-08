@@ -12,6 +12,7 @@ Secundário: Professor
 ### Sumário
 O aluno procura o professor para ensinar a matéria que ele precisa, o sistema procura os professores disponíveis de acordo com as solicitações do aluno (como matéria, horários etc.) 
 
+## 
 Complexidade: Média 
 
 Pós-Condições: Aluno encontra o professor de sua preferência e inicia o caso de uso UC05 “Cria proposta”. 
