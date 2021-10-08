@@ -5,8 +5,9 @@ RA: 22.219.027-4
 
 Identificador: UC02
 
-Atores:	Principal: Gerente 
-Secundário: Professor 
+### Atores
+Principal: Gerente
+Secundário: Professor
 
 Sumário: Gerente recebe os pedidos de cadastro e atualização de conhecimento e deve avaliar a autenticidade dos documentos e aplicar as avaliações digitais para determinar se o professor poderá se cadastrar no sistema. 
 
