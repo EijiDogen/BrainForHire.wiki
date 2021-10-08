@@ -40,7 +40,7 @@ Pontos de Extensão: Não há
 10. Gerente encerra o processo de avaliação, encerrando o caso de uso. 
 
 ## Fluxo alternativo 
-**6a. Gerente recusa o cadastro do professor. **
+**6a. Gerente recusa o cadastro do professor.**
    6a1. Gerente recusa o cadastro devido a alguma inconsistência na documentação. 
    6a2. Sistema notifica o professor sobre a rejeição. 
    6a3. Sistema retorna o gerente à lista de professores 
