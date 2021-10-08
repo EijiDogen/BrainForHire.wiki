@@ -41,11 +41,11 @@ Pontos de Extensão: Não há
 
 ## Fluxo alternativo 
 **6a. Gerente recusa o cadastro do professor.**
+	6a1. Gerente recusa o cadastro devido a alguma inconsistência na documentação. 
+	6a2. Sistema notifica o professor sobre a rejeição. 
+	6a3. Sistema retorna o gerente à lista de professores 
+	6a4. Retorna ao passo 3 do fluxo principal 
 
-   6a1. Gerente recusa o cadastro devido a alguma inconsistência na documentação. 
-   6a2. Sistema notifica o professor sobre a rejeição. 
-   6a3. Sistema retorna o gerente à lista de professores 
-   6a4. Retorna ao passo 3 do fluxo principal 
 
 **10a. Gerente decide avaliar outro professor. **
    10a1. Sistema retorna o gerente à lista de professores.
