@@ -13,6 +13,7 @@ Secundário: Professor
 ### Sumário
 Gerente recebe os pedidos de cadastro e atualização de conhecimento e deve avaliar a autenticidade dos documentos e aplicar as avaliações digitais para determinar se o professor poderá se cadastrar no sistema. 
 
+## 
 Complexidade: Média 
 
 Pós-Condições:	Professor é cadastrado no sistema; Provas para avaliação são enviadas para o professor;  Professor é notificado. 
@@ -22,8 +23,8 @@ Pontos de Inclusão: Não há
 Pontos de Extensão: Não há 
   
 ## Pré-Condições
-1. Gerente deve estar autenticado 
-2. Deve haver ao menos um pedido de cadastro ou atualização no sistema 
+1. Gerente deve estar autenticado no sistema.
+2. Deve haver ao menos um pedido de cadastro ou atualização no sistema .
 
 
 ## Fluxo Principal 
