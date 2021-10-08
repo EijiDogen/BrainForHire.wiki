@@ -12,7 +12,7 @@
 * [Gerenciar negócio][protgerencia]
 
 # Casos de uso
-* [Casos de uso][protclientes]
+* [Casos de uso][casosuso]
 * [Especificação UC02][espec02]
 * [Especificação UC04][espec04]
 * [Especificação UC08][espec08]
@@ -27,3 +27,5 @@
 [espec02]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC02---Avalia-professor
 [espec04]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC04---Busca-professores
 [espec08]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC08---Registra-aula
+
+[casosuso]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
