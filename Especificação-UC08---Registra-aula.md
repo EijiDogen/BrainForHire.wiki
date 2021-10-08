@@ -13,6 +13,8 @@ Secundário: Aluno
 ### Sumário
 Toda vez que um professor realizar uma aula, ele deve registrar seu serviço para que fique guardado no histórico de aulas. 
 
+## 
+
 Complexidade: Média 
 
 Pós-Condições: Aula realizada é registrada no sistema; Professor recebe o pagamento pelo seu serviço; Aluno é notificado; 
