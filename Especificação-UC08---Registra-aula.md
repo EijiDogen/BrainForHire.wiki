@@ -44,15 +44,15 @@ Pontos de Extensão	Não há
 
 8. Sistema envia ao professor o valor da aula com as taxas já abatidas. 
 
-9.Professor recebe o valor combinado pela proposta com as taxas já abatidas; 
+9.Professor recebe o valor combinado pela proposta com as taxas já abatidas.
 
-10. Professor avalia o comportamento do aluno (Opcional); 
+10. Professor avalia o comportamento do aluno (Opcional).
 
 11. O professor encerra o processo, e fecha a página de registrar aula. 
 
  
 
-Fluxos alternativos: 
+## Fluxos alternativos
 **11a. Professor decide registrar outra aula. **
 11a1. Professor clica em “Novo registro” 
 11a2. Retorna ao passo 2 do fluxo principal. 
