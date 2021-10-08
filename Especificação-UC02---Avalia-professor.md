@@ -49,5 +49,7 @@ Pontos de Extensão: Não há
 
 
 10a. Gerente decide avaliar outro professor.
-	10a1. Sistema retorna o gerente à lista de professores.
-	10a2. Retorna ao passo 3 do fluxo principal.
+
+   10a1. Sistema retorna o gerente à lista de professores.
+
+   10a2. Retorna ao passo 3 do fluxo principal.
