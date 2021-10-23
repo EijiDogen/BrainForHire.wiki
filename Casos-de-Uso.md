@@ -11,13 +11,20 @@
 **Gerente**: Gerenciam o funcionamento da empresa. São responsáveis por validar o conhecimento dos professores e gerenciam os dados no sistema para garantir o correto funcionamento do serviço.
 
 ## Casos de uso:
-**Validação de professor (Professores e Gerente)**: Processo de cadastro de um professor no sistema. Os professores se cadastram no sistema e precisam realizar exames para mostrar que possuem um conhecimento mínimo em sua área escolhida. Os gerentes são responsáveis por supervisionar esse processo.
+**UC01 Cadastra-se no sistema**: Processo de cadastro de um professor no sistema que exige que o professor forneça os documentos e informe os seus conhecimentos que deseja oferecer lecionar no aplicativo.
 
-**Atualizar o certificado e conhecimentos (Professores)**: Atualizam seu perfil com novos conhecimentos. Quando alunos buscam um professor, os conhecimentos são importantes para o sistema direcionar os professores para a busca.
+**UC02 Avalia professor**: Processo onde o gerente avalia o perfil de um professor que deseja se cadastrar e determina quais avaliações os professores devem realizar para serem aceitos no sistema.
 
-**Negociar acordo (Professores e alunos)**: Alunos procuram por professores pelo sistema de busca e ambos precisam criar um acordo via conversa para que seja seguido e pago. No final, é registrado no sistema esse acordo.
+**UC03 Realiza avaliação**: Processo onde o professor realiza avaliações digitais que são determinadas durante o processo UC02 pelo gerente. O professor precisa ser aprovado nestes testes para ser aceito no sistema.
 
-**Cadastra-se no app (Alunos)**: Processo de cadastro que alunos seguem para serem registrados no sistema (Professores também se cadastram, mas seu cadastro envolve muitas outras coisas, então esse processo está no caso de uso Validação de professor)
+**UC04 Busca professores**: Processo onde o cliente procura um professor que atende seus requisitos no sistema da BrainForHire.
 
-**Consultar aulas (Alunos, professores e gerente)**: Consulta as aulas que estão agendadas e as aulas que já ocorreram para que todos possam acompanhar/ter provas sobre os serviços que estão sendo realizados.
+**UC05 Cria proposta**: Processo que ocorre quando o cliente encontra um professor adequado durante o UC04. Serve para formalizar um acordo entre o aluno e o professor, onde o aluno determina detalhes do serviço como dias que ocorrerão a aula e preço a ser pago.
 
+**UC06 Aceita proposta**: Processo do professor onde ele recebe uma proposta de um aluno. O professor deve analisar se a proposta do aluno está de acordo com o que foi combinado e ao professor aceitar a proposta, ele se compromete a realizar as aulas solicitadas pelo aluno.
+
+**UC07 Altera agendamento**: Processo realizado pelo professor e pelo aluno para alterar a data ou horário de uma aula caso algo inesperado ocorra.
+
+**UC08 Registra aulas realizadas**: Processo realizado pelo professor para ele registrar as aulas que ele realiza e permitir que o sistema e o aluno acompanhe o progresso do serviço sendo realizado.
+
+**UC09 Emite relatório de aulas**: Processo realizado pelo gerente para ele emitir relatórios que determinam o funcionamento da empresa e permite os gestores analisarem se os serviços estão em correto andamento.
