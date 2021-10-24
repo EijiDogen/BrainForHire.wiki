@@ -31,7 +31,6 @@
 | DEPARTAMENTO | Área em que ele atua |
 | SALÁRIO| Salário|
 
-
 ### PAGAMENTO
 | Atributo | Descrição |
 | --- | --- |
@@ -68,8 +67,6 @@
 | DATA TÉRMINO | Dia e horário que termina a avaliação |
 | NOTA | Avaliação do rendimento do professor |
 | STATUS | Verifica se o professor foi aprovado ou não |
-
-
 
 ### PROVA
 | Atributo | Descrição |
