@@ -3,6 +3,7 @@
 ## DICIONÁRIO DAS CLASSES
 
 ### PESSOA
+Classe abstrata que possui todos os atributos básicos para os dados de uma pessoa, seja ela aluno, professor ou gerente.
 | Atributo | Descrição |
 | --- | --- |
 | NOME| Nome completo da pessoa |
@@ -13,11 +14,13 @@
 | ENDEREÇO | Conjunto de dados que tornam possível sua localização |
 
 ### ALUNO
+Classe que herda de pessoa, usada para os alunos (Clientes)
 | Atributo | Descrição |
 | --- | --- |
 | SALDO | Saldo disponível na conta do aluno |
 
 ### PROFESSOR
+Classe que herda de pessoa, usada para os professores (Provedores de serviço)
 | Atributo | Descrição |
 | --- | --- |
 | CONHECIMENTOS | Área de sua expertise |
@@ -25,6 +28,7 @@
 | NOTA| Nota que recebeu pelos serviços realizados |
 
 ### GERENTE
+Classe que herda de pessoa, usada para os gerentes (Funcionários)
 | Atributo | Descrição |
 | --- | --- |
 | DATA DE ADMISSÃO | Data em que ele entrou na empresa |
@@ -32,6 +36,7 @@
 | SALÁRIO| Salário|
 
 ### PAGAMENTO
+Classe que determina o pagamento do aluno para pagar uma aula agendada.
 | Atributo | Descrição |
 | --- | --- |
 | VALOR | Valor a ser pago pelo aluno |
@@ -39,12 +44,14 @@
 | STATUS | Verificar se o pagamento já foi feito |
 
 ### PROPOSTA
+Classe que possui os dados do acordo entre um aluno e professor.
 | Atributo | Descrição |
 | --- | --- |
 | MATÉRIA | Matéria que será abordada na aula |
 | STATUS | Verifica se a proposta foi aceita ou não |
 
 ### AULA
+Classe que possui os detalhes das aulas individuais que serão realizadas para completar a proposta.
 | Atributo | Descrição |
 | --- | --- |
 | DATA | Dia que será ministrada a aula |
@@ -54,6 +61,7 @@
 | STATUS | Verifica se a aula já foi dada |
 
 ### CERTIFICADOS
+Documentos que comprovam a formação e conclusão de curso de um professor
 | Atributo | Descrição |
 | --- | --- |
 | EMISSOR | Órgão que emitiu o certificado |
