@@ -26,6 +26,7 @@ Classe que herda de pessoa, usada para os professores (Provedores de serviço)
 | CONHECIMENTOS | Área de sua expertise |
 | CERTIFICADOS | Documentos que atestam sua expertise |
 | NOTA| Nota que recebeu pelos serviços realizados |
+| DISPONÍVEL| Define se o professor pode receber propostas|
 
 ### GERENTE
 Classe que herda de pessoa, usada para os gerentes (Funcionários)
@@ -69,6 +70,7 @@ Documentos que comprovam a formação e conclusão de curso de um professor
 |CURSO| Curso do certificado|
 
 ### AVALIAÇÃO
+Classe que representa o processo de avaliação que um gerente realiza para aprovar ou recusar o cadastro de um professor.
 | Atributo | Descrição |
 | --- | --- |
 | DATA INÍCIO | Dia e horário que começa a avaliação |
@@ -77,11 +79,13 @@ Documentos que comprovam a formação e conclusão de curso de um professor
 | STATUS | Verifica se o professor foi aprovado ou não |
 
 ### PROVA
+Classe que representa uma avaliação digital que é composto por questões que serão realizadas pelo professor que deseja provar seu conhecimento em uma matéria.
 | Atributo | Descrição |
 | --- | --- |
 | MATÉRIA | Matéria que será abordada |
 
 ### QUESTÕES
+São as questões individuais que compõe uma prova.
 | Atributo | Descrição |
 | --- | --- |
 | ENUNCIADO | Enunciado da questão |
