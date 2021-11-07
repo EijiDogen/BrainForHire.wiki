@@ -38,7 +38,9 @@ Pontos de Extensão	Não há
 
 4. Sistema requisita detalhes sobre a aula lecionada. 
 
-5. Professor insere detalhes, como um resumo dos assuntos abordados, e envia ao sistema. 
+5. Professor insere detalhes e envia ao sistema.
+- Assunto
+- Observação
 
 6. Sistema registra os detalhes da aula e confirma que a aula foi realizada. 
 
@@ -49,6 +51,8 @@ Pontos de Extensão	Não há
 9. Professor recebe o valor combinado pela proposta com as taxas já abatidas.
 
 10. Professor avalia o comportamento do aluno.
+- Nota
+- Observação
 
 11. O professor encerra o processo, e fecha a página de registrar aula. 
 
