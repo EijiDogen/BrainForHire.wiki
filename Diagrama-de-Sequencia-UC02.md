@@ -1,0 +1,32 @@
+Responsável: Eiji Dogen
+RA: 22.219.027-4
+
+## Caso de uso: Avalia professor
+Identificador: UC02
+
+## Passo a Passo
+
+1. **Gerente escolhe avaliar o cadastro de professores.** _paginaCadastrosPendentes()_
+2. Sistema retorna uma lista de professores que enviaram pedido de cadastro.
+3. **Gerente seleciona um professor da lista.** _acessarCadastro(id_cadastro)_
+4. Sistema mostra as informações do professor e os arquivos referentes a sua documentação e certificados.
+5. Gerente analisa as informações e os arquivos e determina se são válidos ou não.
+6. **Gerente aceita o cadastro.** _aceitarCadastro(id_cadastro)_
+7. Sistema mostra uma lista de provas que podem ser enviadas e aplicadas ao professor para testar seu conhecimento.
+8. **Gerente seleciona as provas que condizem com a área que o professor escolheu lecionar e confirma.** _enviarProvas(id_provas)_
+9. Sistema notifica o professor e disponibiliza as provas a ele.
+10. Gerente encerra o processo de avaliação, encerrando o caso de uso.
+
+## Diagrama de sequência
+
+IMAGEM AQUI
+
+## Imagens do protótipo
+
+### paginaCadastrosPendentes() 
+
+### acessarCadastro(id_cadastro)
+
+### aceitarCadastro(id_cadastro)
+
+### enviarProvas(id_provas)
