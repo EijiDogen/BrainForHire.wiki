@@ -17,6 +17,11 @@
 * [Especificação UC04][espec04]
 * [Especificação UC08][espec08]
 
+# Diagrama sequencial
+* [Diagrama sequencial - Especificação UC02][https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC02]
+* [Diagrama sequencial - Especificação UC04][https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC04]
+* [Diagrama sequencial - Especificação UC08][https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC08]
+
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
 [desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
 [equipe]: https://github.com/EijiDogen/BrainForHire/wiki/Equipe
