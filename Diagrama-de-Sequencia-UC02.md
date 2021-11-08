@@ -23,10 +23,14 @@ Identificador: UC02
 
 ## Imagens do protótipo
 
-### paginaCadastrosPendentes() 
+### paginaCadastrosPendentes()
+![img1](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/eiji1.png)
 
 ### acessarCadastro(id_cadastro)
+![img2](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/eiji22.png)
 
 ### aceitarCadastro(id_cadastro)
+![img3](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/eiji3.png)
 
 ### enviarProvas(id_provas)
+![img4](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/eiji4.png)
