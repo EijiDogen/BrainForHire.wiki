@@ -25,9 +25,13 @@ Identificador: UC08
 ## Imagens do protótipo
 
 ### lista_agenda() 
+![bruno1](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/bruno1.png)
 
 ### acesso_aula(aula)
+![bruno2](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/bruno2.png)
 
 ### detalhes(assunto,obs)
+![bruno3](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/bruno3.png)
 
 ### avalia_aluno(nota, obs)
+![bruno4](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/bruno4.png)
