@@ -6,16 +6,16 @@ Identificador: UC08
 
 ## Passo a Passo
 
-1. **Professor acessa a página para registrar uma aula que ele lecionou.**
+1. **Professor acessa a página para registrar uma aula que ele lecionou.** <br> _lista_agenda()_
 2. Sistema mostra a lista de aulas que ele deve lecionar.
-3. **Professor escolhe a aula que ele lecionou.**
+3. **Professor escolhe a aula que ele lecionou.** <br>_acesso_aula(aula)_
 4. Sistema requisita detalhes sobre a aula lecionada.
-5. **Professor insere detalhes e envia ao sistema.**
+5. **Professor insere detalhes e envia ao sistema.** <br>_detalhes(assunto,obs)_
 6. Sistema registra os detalhes da aula e confirma que a aula foi realizada.
 7. Sistema envia notificação para aluno que uma aula da proposta foi realizada.
 8. Sistema envia ao professor o valor da aula com as taxas já abatidas.
 9. Professor recebe o valor combinado pela proposta com as taxas já abatidas.
-10. **Professor avalia o comportamento do aluno.**
+10. **Professor avalia o comportamento do aluno.** <br>_avalia_aluno(nota, obs)_
 11. O professor encerra o processo, e fecha a página de registrar aula.
 
 ## Diagrama de sequência
@@ -24,10 +24,10 @@ Identificador: UC08
 
 ## Imagens do protótipo
 
-### paginaCadastrosPendentes() 
+### lista_agenda() 
 
-### acessarCadastro(id_cadastro)
+### acesso_aula(aula)
 
-### aceitarCadastro(id_cadastro)
+### detalhes(assunto,obs)
 
-### enviarProvas(id_provas)
+### avalia_aluno(nota, obs)
