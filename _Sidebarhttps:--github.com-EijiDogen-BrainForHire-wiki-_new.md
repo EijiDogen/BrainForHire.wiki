@@ -18,9 +18,9 @@
 * [Especificação UC08][espec08]
 
 # Diagrama sequencial
-* [Diagrama sequencial - Especificação UC02][https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC02]
-* [Diagrama sequencial - Especificação UC04][https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC04]
-* [Diagrama sequencial - Especificação UC08][https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC08]
+* [Diagrama sequencial - Especificação UC02][seque02]
+* [Diagrama sequencial - Especificação UC04][seque04]
+* [Diagrama sequencial - Especificação UC08][seque08]
 
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
 [desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
@@ -32,5 +32,9 @@
 [espec02]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC02---Avalia-professor
 [espec04]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC04---Busca-professores
 [espec08]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC08---Registra-aula
+[seque02]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC02
+[seque04]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC04
+[seque08]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC08
+
 
 [casosuso]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
