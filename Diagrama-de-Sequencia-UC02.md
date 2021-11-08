@@ -19,7 +19,7 @@ Identificador: UC02
 
 ## Diagrama de sequência
 
-IMAGEM AQUI
+![diagrama_sequencial_UC02](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/sequeciadiagramaEIJI.drawio.png)
 
 ## Imagens do protótipo
 
