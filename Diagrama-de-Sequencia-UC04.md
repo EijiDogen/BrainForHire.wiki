@@ -23,12 +23,13 @@ Identificador: UC04
 ## Imagens do protótipo
 
 ### busca_professor()
-
+![renato1](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/renato1.png)
 
 ### requisitar_professor(materia, valor, formacao, experiencia, data, horario)
-
+![renato2](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/renato2.png)
 
 ### contatar_professor()
-
+![renato3](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/renato3.png)
 
 ### criar_proposta()
+![renato4](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaSequencial/renato4.png)
