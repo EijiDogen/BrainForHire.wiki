@@ -15,7 +15,11 @@
 * [Casos de uso][casosuso]
 * [Especificação UC01][espec01]
 * [Especificação UC02][espec02]
+* [Especificação UC03][espec03]
 * [Especificação UC04][espec04]
+* [Especificação UC05][espec05]
+* [Especificação UC06][espec06]
+* [Especificação UC07][espec07]
 * [Especificação UC08][espec08]
 
 # Diagrama sequencial
