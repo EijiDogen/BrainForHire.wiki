@@ -21,6 +21,7 @@
 * [Especificação UC06][espec06]
 * [Especificação UC07][espec07]
 * [Especificação UC08][espec08]
+* [Especificação UC09][espec09]
 
 # Diagrama sequencial
 * [Diagrama sequencial - Especificação UC02][seque02]
@@ -39,6 +40,7 @@
 [espec03]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC03-Realiza-avalia%C3%A7%C3%A3o
 [espec04]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC04---Busca-professores
 [espec08]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC08---Registra-aula
+[espec09]
 [seque02]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC02
 [seque04]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC04
 [seque08]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC08
