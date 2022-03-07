@@ -32,6 +32,7 @@
 [protgerencia]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipo:-Gerenciar-neg%C3%B3cio
 [espec01]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastra-se-no-sistema
 [espec02]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC02---Avalia-professor
+[espec03]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC03-Realiza-avalia%C3%A7%C3%A3o
 [espec04]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC04---Busca-professores
 [espec08]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC08---Registra-aula
 [seque02]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC02
