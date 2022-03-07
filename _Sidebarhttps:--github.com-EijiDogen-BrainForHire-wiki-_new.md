@@ -13,6 +13,7 @@
 
 # Casos de uso
 * [Casos de uso][casosuso]
+* [Especificação UC01][espec01]
 * [Especificação UC02][espec02]
 * [Especificação UC04][espec04]
 * [Especificação UC08][espec08]
@@ -29,6 +30,7 @@
 [protclientes]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipo:-Aplicativo-dos-Clientes
 [protprof]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipo:-Aplicativo-dos-Professores
 [protgerencia]: https://github.com/EijiDogen/BrainForHire/wiki/Prot%C3%B3tipo:-Gerenciar-neg%C3%B3cio
+[espec01]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC01-Cadastra-se-no-sistema
 [espec02]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC02---Avalia-professor
 [espec04]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC04---Busca-professores
 [espec08]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC08---Registra-aula
