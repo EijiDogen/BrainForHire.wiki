@@ -5,8 +5,6 @@ Identificador: UC03
 ### Atores
 Principal: Professor
 
-Secundário: Gerente
-
 ### Sumário
 Processo onde o professor realiza avaliações digitais que são determinadas durante o processo UC02 pelo gerente. O professor precisa ser aprovado nestes testes para ser aceito no sistema.
 
