@@ -40,7 +40,7 @@
 [espec03]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC03-Realiza-avalia%C3%A7%C3%A3o
 [espec04]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC04---Busca-professores
 [espec05]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC05-Cria-proposta
-[espec06]:
+[espec06]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC06-Aceita-proposta
 [espec07]:
 [espec08]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC08---Registra-aula
 [espec09]:
