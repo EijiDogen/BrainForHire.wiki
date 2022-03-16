@@ -1,5 +1,5 @@
 # Diagrama
-![Casos de Uso](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/Caso_de_uso/casosdeuso.drawio.png)
+![Casos de Uso](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/Caso_de_uso/diagramaCasoDeUso.drawio.png)
 
 # Descrição:
 
