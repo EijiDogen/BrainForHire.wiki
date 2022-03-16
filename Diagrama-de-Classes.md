@@ -1,0 +1,1 @@
+![Diagrama de Classes](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/Diagrama_classe_dominio/diagramaClass.drawio.png)
