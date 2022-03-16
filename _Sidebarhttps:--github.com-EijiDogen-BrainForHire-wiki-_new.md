@@ -23,6 +23,9 @@
 * [Especificação UC08][espec08]
 * [Especificação UC09][espec09]
 
+# Diagrama de Classes
+* [Diagrama de Classes][diagrclasse]
+
 # Diagrama sequencial
 * [Diagrama sequencial - Especificação UC02][seque02]
 * [Diagrama sequencial - Especificação UC04][seque04]
@@ -50,3 +53,4 @@
 
 
 [casosuso]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[diagrclasse]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Classes
