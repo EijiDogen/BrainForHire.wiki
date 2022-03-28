@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramasDeSequenciaCompletos/2.%20AdicionarConhecimento.drawio.png)
