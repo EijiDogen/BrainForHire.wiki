@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramasDeSequenciaCompletos/4.%20EnviaMensagem.drawio.png)
