@@ -35,5 +35,5 @@ Usuário deve estar na página de cadastro.
 4a2. Sistema mostra uma mensagem de erro, e o usuário deve retornar ao passo 3 se deseja continuar.
 
 8a. Funcionário não aprova as fotos pois há alguma discrepância entre a foto do usuário e documento ou as fotos não estão legíveis.<br>
-8a2. Sistema infoma ao usuário que o cadastro foi recusado.<br>
+8a2. Sistema informa ao usuário que o cadastro foi recusado.<br>
 8a3. O usuário deve retornar ao passo 6 se deseja continuar.
