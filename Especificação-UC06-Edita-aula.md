@@ -1,4 +1,4 @@
-# Caso de uso: Altera agendamento
+# Caso de uso: Edita agendamento
 
 Identificador: UC06
 
