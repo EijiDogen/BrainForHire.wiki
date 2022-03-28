@@ -40,8 +40,8 @@ Pós-Condições: Aluno encontra o professor de sua preferência e têm ele adic
 10. Aluno encerra o processo de busca e agora pode conversar com o professor a partir de sua lista de contato.
 
 ## Fluxo alternativo
-10a. Aluno decide adicionar outro professor.
-10a2. Aluno retorna ao passo 8 do fluxo principal.
+10a. Aluno decide adicionar outro professor.<br>
+10a2. Aluno retorna ao passo 8 do fluxo principal.<br>
 
 ## Fluxo de exceção
 6a. Sistema não encontra um professor que atenda aos requisitos do aluno.<br>
