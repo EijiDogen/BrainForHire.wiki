@@ -21,12 +21,10 @@
 
 **UC04 Envia mensagem**: Processo de envio de mensagem através de um sistema de chat. Geralmente ocorre após um aluno adicionar um professor à sua lista de contato para discutir o serviço a ser realizado ou para conversar sobre o material sendo lecionado entre as aulas.
 
-**UC05 Cria proposta**: Processo que ocorre quando o cliente encontra um professor adequado durante o UC04. Serve para formalizar um acordo entre o aluno e o professor, onde o aluno determina detalhes do serviço como dias que ocorrerão a aula e preço a ser pago.
+**UC05 Cria proposta**: Processo que ocorre quando o cliente encontra um professor adequado durante o UC03 e UC04. Serve para formalizar um acordo entre o aluno e o professor, onde o professor determina detalhes do serviço como dias que ocorrerão a aula e preço a ser pago. O processo é finalizado quando o aluno aceitar a proposta do professor e o pagamento é efetuado.
 
-**UC06 Aceita proposta**: Processo do professor onde ele recebe uma proposta de um aluno. O professor deve analisar se a proposta do aluno está de acordo com o que foi combinado e ao professor aceitar a proposta, ele se compromete a realizar as aulas solicitadas pelo aluno.
+**UC06 Edita aula**: Processo realizado pelo professor ou pelo aluno para alterar a data ou horário de uma aula caso algo inesperado ocorra.
 
-**UC07 Altera agendamento**: Processo realizado pelo professor e pelo aluno para alterar a data ou horário de uma aula caso algo inesperado ocorra.
+**UC07 Confirma aula realizada**: Processo realizado pelo professor para ele registrar as aulas que ele realiza e permitir que o sistema e o aluno acompanhe o progresso do serviço sendo realizado. Para registrar a aula, o professor precisa inserir o Token que é gerado pelo aplicativo do aluno. Dessa forma, é necessário que ambos os atores estejam de acordo com a conclusão da aula.
 
-**UC08 Registra aulas realizadas**: Processo realizado pelo professor para ele registrar as aulas que ele realiza e permitir que o sistema e o aluno acompanhe o progresso do serviço sendo realizado.
-
-**UC09 Emite relatório de aulas**: Processo realizado pelo gerente para ele emitir relatórios que determinam o funcionamento da empresa e permite os gestores analisarem se os serviços estão em correto andamento.
+**UC08 Avalia professor**: Processo realizado pelo aluno onde ele atribui uma nota e comentário para um professor com quem ele possui uma proposta ativa ou que já foi terminada.
