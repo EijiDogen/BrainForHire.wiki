@@ -8,16 +8,18 @@
 
 **Alunos**: Solicitam aulas particulares de professores através do aplicativo.
 
-**Gerente**: Gerenciam o funcionamento da empresa. São responsáveis por validar o conhecimento dos professores e gerenciam os dados no sistema para garantir o correto funcionamento do serviço.
+**Gateway de pagamento**: Serviço terceirizado. Utiliza-se a API desse serviço para realizar e autorizar pagamentos.
+
+**Funcionário**: Funcionários da empresa cuja principal responsabilidade é validar documentos e fotos do cadastro de usuários no sistema e cadastro de novos conhecimentos para o professor.
 
 ## Casos de uso:
-**UC01 Cadastra-se no sistema**: Processo de cadastro de um professor no sistema que exige que o professor forneça os documentos e informe os seus conhecimentos que deseja oferecer lecionar no aplicativo.
+**UC01 Cadastra no sistema**: Processo de cadastro de um professor ou aluno no sistema que exige que o usuário forneça seus dados, foto de perfil e foto de seu documento de identidade.
 
-**UC02 Avalia professor**: Processo onde o gerente avalia o perfil de um professor que deseja se cadastrar e determina quais avaliações os professores devem realizar para serem aceitos no sistema.
+**UC02 Adiciona conhecimento**: Processo onde o professor adiciona um novo conhecimento em seu portfolio para alunos encontra-los quando buscarem por esse conhecimento específico. É necessário que o professor mostre uma foto de um certificado para um funcionário validar se é autêntico.
 
-**UC03 Realiza avaliação**: Processo onde o professor realiza avaliações digitais que são determinadas durante o processo UC02 pelo gerente. O professor precisa ser aprovado nestes testes para ser aceito no sistema.
+**UC03 Busca professores**: Processo onde o aluno procura um professor que atende seus requisitos no sistema da BrainForHire. Se interessar por um professor, esse professor é adicionado à lista de contato do aluno.
 
-**UC04 Busca professores**: Processo onde o cliente procura um professor que atende seus requisitos no sistema da BrainForHire.
+**UC04 Envia mensagem**: Processo de envio de mensagem através de um sistema de chat. Geralmente ocorre após um aluno adicionar um professor à sua lista de contato para discutir o serviço a ser realizado ou para conversar sobre o material sendo lecionado entre as aulas.
 
 **UC05 Cria proposta**: Processo que ocorre quando o cliente encontra um professor adequado durante o UC04. Serve para formalizar um acordo entre o aluno e o professor, onde o aluno determina detalhes do serviço como dias que ocorrerão a aula e preço a ser pago.
 
