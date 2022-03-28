@@ -26,14 +26,14 @@
 * [Diagrama de Classes][diagrclasse]
 
 # Diagrama sequencial
-* [Diagrama sequencial - Especificação UC01][seque01]
-* [Diagrama sequencial - Especificação UC02][seque02]
-* [Diagrama sequencial - Especificação UC03][seque03]
-* [Diagrama sequencial - Especificação UC04][seque04]
-* [Diagrama sequencial - Especificação UC05][seque05]
-* [Diagrama sequencial - Especificação UC06][seque06]
-* [Diagrama sequencial - Especificação UC07][seque07]
-* [Diagrama sequencial - Especificação UC08][seque08]
+* [Diagrama sequencial - UC01][seque01]
+* [Diagrama sequencial - UC02][seque02]
+* [Diagrama sequencial - UC03][seque03]
+* [Diagrama sequencial - UC04][seque04]
+* [Diagrama sequencial - UC05][seque05]
+* [Diagrama sequencial - UC06][seque06]
+* [Diagrama sequencial - UC07][seque07]
+* [Diagrama sequencial - UC08][seque08]
 
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
 [desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
