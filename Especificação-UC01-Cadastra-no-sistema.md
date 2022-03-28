@@ -1,24 +1,21 @@
-# Caso de uso: Cadastra-se no sistema
+# Caso de uso: Cadastra no sistema
 
 Identificador: UC01
 
 ### Atores
-Principal: Professor
+Principal: Usuário (Professores e Alunos)
+Secundário: Funcionário
 
 ### Sumário
-Processo de cadastro de um professor no sistema que exige que o professor forneça os documentos e informe os seus conhecimentos que deseja oferecer lecionar no aplicativo.
+Processo de cadastro de um usuário no sistema que exige que o usuário informe seus dados e forneça fotos de perfil e de seu documento de identidade. As fotos devem ser validadas por um funcionário.
 
 ## 
-Complexidade: Média 
+Complexidade: Simples;
 
-Pós-Condições:	Professor é cadastrado no sistema;
-
-Pontos de Inclusão: UC03 Realiza avaliação
-
-Pontos de Extensão: Não há 
-  
+Pós-Condições:	Usuário é cadastrado no sistema;
+ 
 ## Pré-Condições
-Nenhuma
+Usuário deve estar na página de cadastro.
 
 ## Fluxo Principal 
 
