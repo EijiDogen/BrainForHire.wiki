@@ -46,7 +46,6 @@
 [espec06]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC06-Edita-aula
 [espec07]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC07--Confirma-aula-realizada
 [espec08]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC08-Avalia-professor
-[espec09]: https://github.com/EijiDogen/BrainForHire/wiki/Especifica%C3%A7%C3%A3o-UC09-Emite-relat%C3%B3rio-de-aulas
 [seque02]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC02
 [seque04]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC04
 [seque08]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Sequencia-UC08
