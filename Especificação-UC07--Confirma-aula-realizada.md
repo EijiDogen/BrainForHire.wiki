@@ -42,5 +42,5 @@ Pós-Condições: Aula realizada é registrada no sistema; Aluno é notificado;
 10. O professor encerra o processo, e fecha a página de registrar aula. 
 
 ## Fluxos alternativos
-8a. Sistema registra os detalhes da aula e confirma que essa foi a ultima aula pendente da proposta.
-8a2. Sistema registra que a proposta foi concluida.
+8a. Sistema registra os detalhes da aula e confirma que essa foi a ultima aula pendente da proposta.<br>
+8a2. Sistema registra que a proposta foi concluida.<br>
