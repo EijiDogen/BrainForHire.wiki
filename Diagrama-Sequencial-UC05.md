@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramasDeSequenciaCompletos/5.%20CriaProposta.drawio.png)
