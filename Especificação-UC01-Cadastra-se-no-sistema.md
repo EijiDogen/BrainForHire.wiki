@@ -22,16 +22,21 @@ Nenhuma
 
 ## Fluxo Principal 
 
-1. Professor inicia o processo de cadastro.
-2. Sistema requisita documentação do professor.
-3. Professor preenche os campos para sua identificação e faz upload de sua documentação.
-4. Sistema requisita quais matérias o professor deseja lecionar e documentos para comprovar sua especialidade.
-5. Professor preenche os campos informando quais matérias pretende lecionar e faz upload de certificados.
-6. Sistema registra o envio do professor no sistema.
-7. O professor aguarda o inicio do caso de uso UC03 (Realiza avaliação).
-8. O sistema retorna o resultado da avaliação do professor, aprovando seu cadastro no sistema.
-9. O professor finaliza o processo de cadastro, encerrando o caso de uso.
+1. Usuário inicia o processo de cadastro.
+2. Sistema requisita informações do usuário.
+3. Usuário preenche os campos para sua identificação e específica se é aluno ou professor.
+4. Sistema verifica que esse usuário já não está registrado no sistema.
+5. Sistema requisita fotos de perfil e documentação.
+6. Usuário fornece as fotos.
+7. Sistema realiza upload de fotos para um servidor da BrainForHire e pede por aprovação de um funcionário para prosseguir o cadastro.
+8. Funcionário valida e aprova as fotos.
+9. Sistema confirma o registro do usuário e informa ao usuário que o cadastro foi bem sucedido.
+10. O usuário finaliza o processo de cadastro, encerrando o caso de uso.
 
-## Fluxo alternativo 
-**8a. O sistema retorna o resultado da avaliação do professor, reprovando seu cadastro no sistema.<br>**
-8a2. Professor finaliza o processo de cadastro, encerrando o caso de uso.<br>
+## Fluxo de exceção
+4a. Sistema verifica que esse usuário já está registrado e não pode prosseguir com o cadastro.<br>
+4a2. Sistema mostra uma mensagem de erro, e o usuário deve retornar ao passo 3 se deseja continuar.
+
+8a. Funcionário não aprova as fotos pois há alguma discrepância entre a foto do usuário e documento ou as fotos não estão legíveis.<br>
+8a2. Sistema infoma ao usuário que o cadastro foi recusado.<br>
+8a3. O usuário deve retornar ao passo 6 se deseja continuar.
