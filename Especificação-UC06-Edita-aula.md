@@ -33,6 +33,6 @@ Pós-Condições: Agendamento da aula é alterado; Professor ou aluno são notif
 7. Usuário finaliza o processo de alteração dos agendamentos, encerra o caso de uso.
 
 ## Fluxo alternativo 
-10a. Aluno decide alterar outro agendamento.<br>
-10a1. Sistema retorna o aluno à lista de agendamentos.<br>
-10a2. Retorna ao passo 3 do fluxo principal.<br>
+7a. Aluno decide alterar outro agendamento.<br>
+7a1. Sistema retorna o aluno à lista de agendamentos.<br>
+7a2. Retorna ao passo 3 do fluxo principal.<br>
