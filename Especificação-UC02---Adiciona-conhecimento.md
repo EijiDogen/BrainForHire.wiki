@@ -33,6 +33,6 @@ Pós-Condições:	Conhecimento do professor é adicionado ao seu portfolio.
 7. Professor encerra o caso de uso.
 
 ## Fluxo de exceção
-5a. Funcionário rejeita o pedido devido a inconsistências.
-5a2. Sistema não confirma a adição do conhecimento ao portfolio e notifica o professor.
-5a3. Professor encerra o caso de uso. Deve reiniciar do início se deseja tentar adicionar o conhecimento novamente.
+5a. Funcionário rejeita o pedido devido a inconsistências.<br>
+5a2. Sistema não confirma a adição do conhecimento ao portfolio e notifica o professor.<br>
+5a3. Professor encerra o caso de uso. Deve reiniciar do início se deseja tentar adicionar o conhecimento novamente.<br>
