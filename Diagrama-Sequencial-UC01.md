@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramasDeSequenciaCompletos/1.%20CadastraNoSistema.drawio.png)
+![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramasDeSequenciaCompletos/1.%20CadastraNoSistemaR1.drawio.png)
