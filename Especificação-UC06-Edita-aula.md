@@ -1,4 +1,4 @@
-# Caso de uso: Edita agendamento
+# Caso de uso: Edita aula
 
 Identificador: UC06
 
