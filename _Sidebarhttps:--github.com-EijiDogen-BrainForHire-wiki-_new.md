@@ -35,6 +35,18 @@
 * [Diagrama sequencial - UC07][seque07]
 * [Diagrama sequencial - UC08][seque08]
 
+# Diagrama de estados
+* [Diagrama estados - Aluno][esta01]
+* [Diagrama estados - Professor][esta02]
+* [Diagrama estados - ListaContatos][esta03]
+* [Diagrama estados - Chat][esta04]
+* [Diagrama estados - Mensagem][esta05]
+* [Diagrama estados - Portfolio][esta06]
+* [Diagrama estados - Conhecimento][esta07]
+* [Diagrama estados - Proposta][esta08]
+* [Diagrama estados - Aula][esta09]
+* [Diagrama estados - Avaliacao][esta10]
+
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
 [desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
 [equipe]: https://github.com/EijiDogen/BrainForHire/wiki/Equipe
@@ -58,6 +70,17 @@
 [seque06]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-Sequencial-UC06
 [seque07]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-Sequencial-UC07
 [seque08]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-Sequencial-UC08
+[esta01]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta02]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta03]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta04]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta05]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta06]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta07]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta08]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta09]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+[esta10]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
+
 
 
 
