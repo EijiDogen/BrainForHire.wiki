@@ -70,17 +70,16 @@
 [seque06]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-Sequencial-UC06
 [seque07]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-Sequencial-UC07
 [seque08]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-Sequencial-UC08
-[esta01]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta02]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta03]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta04]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta05]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta06]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta07]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta08]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta09]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-[esta10]: https://github.com/EijiDogen/BrainForHire/wiki/Casos-de-Uso
-
+[esta01]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Aluno
+[esta02]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Professor
+[esta03]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-ListaContatos
+[esta04]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Chat
+[esta05]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Mensagem
+[esta06]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Portfolio
+[esta07]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Conhecimento
+[esta08]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Proposta
+[esta09]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Aula
+[esta10]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Avaliacao
 
 
 
