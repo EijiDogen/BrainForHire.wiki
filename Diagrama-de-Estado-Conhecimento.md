@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/EijiDogen/BrainForHire/main/diagramaEstados/EstadosConhecimento.drawio.png)
