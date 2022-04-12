@@ -1,7 +1,7 @@
 Responsável: Bruno da Silva Soffo<br>
 RA: 22.219.001-9
 
-# Caso de uso: Registra aula
+# Caso de uso: Confirma aula realizada
 
 Identificador: UC07
 
