@@ -49,6 +49,8 @@
 
 # Diagrama de atividades
 * [Diagrama atividades - Sistema][ativ01]
+* [Diagrama atividades - Metodo 1][ativ02]
+* [Diagrama atividades - Metodo 2][ativ03]
 
 [home]: https://github.com/EijiDogen/BrainForHire/wiki
 [desc]: https://github.com/EijiDogen/BrainForHire/wiki#nosso-objetivo
@@ -84,6 +86,8 @@
 [esta09]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Aula
 [esta10]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Estado-Avaliacao
 [ativ01]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Atividades-Sistema
+[ativ02]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Atividades-Metodo-1
+[ativ03]: https://github.com/EijiDogen/BrainForHire/wiki/Diagrama-de-Atividades-Metodo-2
 
 
 
